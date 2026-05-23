@@ -459,6 +459,7 @@ tailwind.config = {
     </div>
   </div>
 </section>
+
 <!-- ==================== SPECIAL MESSAGE ==================== -->
 <section id="message" class="relative py-24 px-6" style="background: linear-gradient(180deg, #fff1f2, #fce7f3, #f0e6ff, #fff1f2);">
   <div class="absolute top-10 right-10 text-5xl opacity-20 slow-rotate">🌻</div>
@@ -512,6 +513,7 @@ tailwind.config = {
     </div>
   </div>
 </section>
+
 <!-- ==================== REASONS I LOVE YOU ==================== -->
 <section id="reasons" class="relative py-24 px-6 bg-gradient-to-b from-rose-50 to-pink-50">
   <div class="max-w-5xl mx-auto">
@@ -563,9 +565,6 @@ tailwind.config = {
           <h4 class="font-serif text-lg font-semibold text-rose-900 mb-1">The way you love me back</h4>
           <p class="text-rose-600/70 text-sm">I LOVE YOU MONU 💝</p>
         </div>
-        <h4 class="font-serif text-lg font-semibold text-rose-900 mb-1">The way you love me back</h4>
-          <p class="text-rose-600/70 text-sm">I LOVE YOU MONU 💝</p>
-        </div>
       </div>
       <div class="flex items-start gap-4 love-card bg-white/70 backdrop-blur-sm rounded-2xl p-6 border border-rose-200/50">
         <div class="flex-shrink-0 w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center text-lg">7</div>
@@ -608,6 +607,7 @@ tailwind.config = {
     </p>
   </div>
 </section>
+
 <!-- ==================== PROMISE SECTION ==================== -->
 <section class="py-24 px-6 relative" style="background: linear-gradient(180deg, #fff1f2, #fce7f3, #f0e6ff);">
   <div class="max-w-3xl mx-auto text-center">
@@ -654,6 +654,7 @@ tailwind.config = {
   </button>
   <div id="burst-container" class="fixed inset-0 pointer-events-none z-50"></div>
 </section>
+
 <!-- ==================== FOOTER ==================== -->
 <footer class="py-16 px-6 text-center" style="background: linear-gradient(180deg, #fff1f2, #fce7f3);">
   <div class="max-w-2xl mx-auto">
@@ -693,7 +694,8 @@ tailwind.config = {
       menu.classList.remove('-translate-y-full', 'opacity-0', 'pointer-events-none');
     }
   }
-    // Create floating hearts
+
+  // Create floating hearts
   function createFloatingHearts() {
     const container = document.getElementById('hearts-container');
     const hearts = ['💕', '💖', '💗', '💓', '💞', '💝', '❤️', '🩷', '🤍', '💘'];
@@ -726,15 +728,6 @@ tailwind.config = {
   }
 
   // Burst hearts on button click
-  function burstHearts() {
-    const container = document.getElementById('burst-container');
-    const hearts = ['💕', '💖', '💗', '💓', '💞', '💝', '❤️', '🩷', '💘', '🥰', '😍'];
-    const messages = [
-      'I LOVE YOU MONU!', 'I LOVE YOU!', '💖 MONU 💖',
-      'LOVE YOU FOREVER!', 'MY EVERYTHING!', '💕💕💕',
-      'I LOVE YOU MONU!', 'ALWAYS YOURS!', '💖💖💖'
-    ];
-    // Burst hearts on button click
   function burstHearts() {
     const container = document.getElementById('burst-container');
     const hearts = ['💕', '💖', '💗', '💓', '💞', '💝', '❤️', '🩷', '💘', '🥰', '😍'];
@@ -780,7 +773,8 @@ tailwind.config = {
     // Show toast
     showToast();
   }
-    // Toast notification
+
+  // Toast notification
   function showToast() {
     const toast = document.getElementById('toast');
     const messages = [
